@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abhishek Biradar is a Computer Science Engineering student and Full Stack Developer who builds Django web apps and computer-vision projects.">
+  <meta name="theme-color" content="#F3F5F8">
+  <title>Abhishek Biradar | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Abhishek Biradar, home">AB<span>.</span></a>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Internships</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#resume">Resume</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="scan" aria-hidden="true"></div>
+      <div class="container">
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to internship and entry-level opportunities</p>
+
+        <h1 class="name"><span class="det" data-label="developer 0.98" style="--c: var(--box-a); --d: .5s; --ix: 14px; --iy: 10px">Abhishek Biradar</span></h1>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="role"><span class="det" data-label="full-stack 0.96" style="--c: var(--box-b); --d: 1s; --ix: 10px; --iy: 6px">Full Stack Developer and CSE student</span></p>
+            <p class="hero-text">I build practical web applications and explore AI-powered solutions. I enjoy turning ideas into useful, responsive digital experiences.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="Abhishek_Biradar_Resume.pdf" download>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M4 21h16"/></svg>
+                Download resume
+              </a>
+              <a class="button secondary" href="#projects">See my work</a>
+              <a class="button secondary" href="mailto:abhishekbiradar883@gmail.com">Email me</a>
+            </div>
+            <ul class="quick-links" aria-label="Profiles">
+              <li><a href="https://www.linkedin.com/in/abhishek-biradar-990772329/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+              <li><a href="https://github.com/abhishekbiradar883-tech" target="_blank" rel="noreferrer">GitHub</a></li>
+            </ul>
+          </div>
+
+          <figure class="hero-portrait">
+            <img src="profile-photo.webp" alt="Portrait of Abhishek Biradar" width="1106" height="1422">
+            <figcaption>Abhishek Biradar <span>Full Stack Developer</span></figcaption>
+          </figure>
+
+          <ul class="stack" aria-label="Main technologies">
+            <li><span class="det" data-label="python 0.97" style="--c: var(--box-a); --d: 1.4s; --ix: 8px; --iy: 6px">Python</span></li>
+            <li><span class="det" data-label="django 0.95" style="--c: var(--box-b); --d: 1.6s; --ix: 8px; --iy: 6px">Django</span></li>
+            <li><span class="det" data-label="javascript 0.93" style="--c: var(--box-c); --d: 1.8s; --ix: 8px; --iy: 6px">JavaScript</span></li>
+            <li><span class="det" data-label="yolov8 0.91" style="--c: var(--box-a); --d: 2s; --ix: 8px; --iy: 6px">YOLOv8</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container section-grid">
+        <h2>About</h2>
+        <div class="section-body">
+          <p class="lead">A curious Computer Science Engineering student focused on building, learning, and solving real-world problems through technology.</p>
+          <div class="about-cols">
+            <p>I'm pursuing a B.E. in Computer Science and Engineering at M S Engineering College, Bengaluru. My hands-on work includes Django-based full-stack applications and computer-vision projects using Python, YOLOv8 and OpenCV.</p>
+            <p>I have completed Full Stack Development internship programs at CodeAlpha and Codec Technologies, and I'm looking forward to contributing to a development team while growing my skills.</p>
+          </div>
+          <dl class="facts">
+            <div><dd>8.02</dd><dt>Current CGPA</dt></div>
+            <div><dd>2</dd><dt>Internship programs</dt></div>
+            <div><dd>4</dd><dt>Featured projects</dt></div>
+            <div><dd>7</dd><dt>Certificates earned</dt></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container section-grid">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div class="skill-row"><dt>Programming</dt><dd><ul class="chips"><li>Python</li><li>Java</li><li>JavaScript</li><li>SQL</li></ul></dd></div>
+          <div class="skill-row"><dt>Web development</dt><dd><ul class="chips"><li>HTML</li><li>CSS</li><li>Django</li><li>Responsive UI</li></ul></dd></div>
+          <div class="skill-row"><dt>Databases</dt><dd><ul class="chips"><li>MySQL</li><li>MongoDB</li><li>SQLite</li></ul></dd></div>
+          <div class="skill-row"><dt>Tools and platforms</dt><dd><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li></ul></dd></div>
+          <div class="skill-row"><dt>AI and computer vision</dt><dd><ul class="chips"><li>Machine Learning</li><li>YOLOv8</li><li>OpenCV</li><li>Deep Learning</li></ul></dd></div>
+          <div class="skill-row"><dt>Core subjects</dt><dd><ul class="chips"><li>DSA</li><li>DBMS</li><li>Operating Systems</li><li>Computer Networks</li></ul></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container section-grid">
+        <h2>Internships</h2>
+        <ol class="timeline">
+          <li class="tl-item">
+            <p class="tl-date">20 Oct – 20 Nov 2026</p>
+            <h3>Full Stack Development Intern</h3>
+            <p class="tl-co">CodeAlpha, virtual</p>
+            <ul>
+              <li>Completed a one-month virtual Full Stack Development internship.</li>
+              <li>Developed an e-commerce store project with product listing, authentication, shopping cart and order-management features.</li>
+              <li>Applied Django and web technologies to build application functionality.</li>
+            </ul>
+          </li>
+          <li class="tl-item">
+            <p class="tl-date">15 Oct – 15 Nov 2026</p>
+            <h3>Full Stack Developer Intern</h3>
+            <p class="tl-co">Codec Technologies Pvt. Ltd.</p>
+            <ul>
+              <li>Completed a one-month AICTE- and ICAC-approved industrial training and internship program.</li>
+              <li>Completed Full Stack Development training and strengthened practical software-development skills.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container section-grid">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article class="project p-blue p1">
+            <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <p class="project-type">Full stack</p>
+            <h3>Social Media Platform</h3>
+            <p>A Django social platform with user registration, profiles, posts, likes, comments, following, notifications and private messaging.</p>
+            <ul class="tags"><li>Python</li><li>Django</li><li>HTML/CSS</li><li>JavaScript</li></ul>
+            <a class="project-link" href="https://github.com/abhishekbiradar883-tech" target="_blank" rel="noreferrer">See code on GitHub</a>
+          </article>
+          <article class="project p-teal p2">
+            <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <p class="project-type">Full stack</p>
+            <h3>E-Commerce Store</h3>
+            <p>An online store project featuring product browsing, user authentication, a shopping cart and order-management functionality.</p>
+            <ul class="tags"><li>Python</li><li>Django</li><li>SQL</li></ul>
+            <a class="project-link" href="https://github.com/abhishekbiradar883-tech" target="_blank" rel="noreferrer">See code on GitHub</a>
+          </article>
+          <article class="project p-violet p3">
+            <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <p class="project-type">AI and machine learning</p>
+            <h3>Crime Prediction and Smart Surveillance</h3>
+            <p>A smart-city-focused project applying machine learning and graph-topology concepts to crime prediction and surveillance.</p>
+            <ul class="tags"><li>Machine Learning</li><li>Graph Topology</li><li>IoT</li></ul>
+            <a class="project-link" href="https://github.com/abhishekbiradar883-tech" target="_blank" rel="noreferrer">See code on GitHub</a>
+          </article>
+          <article class="project p-green p4">
+            <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg>
+            <p class="project-type">Computer vision</p>
+            <h3>Real-Time Waste Classification</h3>
+            <p>A waste classification workflow using images and live video, with object labels, bounding boxes and confidence scores.</p>
+            <ul class="tags"><li>Python</li><li>YOLOv8</li><li>OpenCV</li></ul>
+            <a class="project-link" href="https://github.com/abhishekbiradar883-tech" target="_blank" rel="noreferrer">See code on GitHub</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container section-grid">
+        <h2>Education</h2>
+        <ul class="edu">
+          <li>
+            <div><h3>M S Engineering College</h3><p>B.E. in Computer Science and Engineering, Bengaluru</p></div>
+            <div class="edu-meta"><span>2023 – Present</span><strong>CGPA 8.02</strong></div>
+          </li>
+          <li>
+            <div><h3>Janani PU College</h3><p>Pre-University Course, Gulbarga</p></div>
+            <div class="edu-meta"><span>2021 – 2023</span><strong>84.66%</strong></div>
+          </li>
+          <li>
+            <div><h3>Government High School</h3><p>SSLC, Gulbarga</p></div>
+            <div class="edu-meta"><span>2020 – 2021</span><strong>73.12%</strong></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="certificates">
+      <div class="container section-grid">
+        <h2>Certificates</h2>
+        <ul class="certs">
+          <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><p><strong>Full Stack Development Internship</strong><small>CodeAlpha, November 2026</small></p></li>
+          <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><p><strong>Full Stack Developer Internship</strong><small>Codec Technologies, November 2026</small></p></li>
+          <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><p><strong>Full Stack Development Training</strong><small>Codec Technologies, November 2026</small></p></li>
+          <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><p><strong>Google Cloud Career Launchpad</strong><small>Computing Foundations track, Google Cloud, April 2026</small></p></li>
+          <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><p><strong>Basics of Python</strong><small>Infosys Springboard, November 2025</small></p></li>
+          <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><p><strong>Software Engineering</strong><small>Infosys Springboard, November 2025</small></p></li>
+          <li><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l3 3 5-6"/></svg><p><strong>Artificial Intelligence Foundation</strong><small>Infosys Springboard, September 2025</small></p></li>
+          <li class="in-progress"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-dasharray="3 3"/><path d="M12 7v5l3 2"/></svg><p><strong>SAP CU 5.0</strong><small>In progress, expected 2026</small></p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="resume">
+      <div class="container section-grid">
+        <h2>Resume</h2>
+        <div class="resume">
+          <a class="resume-preview" href="Abhishek_Biradar_Resume.pdf" target="_blank" rel="noreferrer" aria-label="Open my resume as a PDF in a new tab">
+            <img src="resume-preview.png" width="794" height="1123" alt="First page of Abhishek Biradar's resume, showing education, internships, projects and skills" loading="lazy">
+          </a>
+          <div class="resume-copy">
+            <h3>A one-page summary of my work</h3>
+            <p>My resume covers my education, both internships, four projects, technical skills and certificates. Download it as a PDF to share with your team.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="Abhishek_Biradar_Resume.pdf" download>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M4 21h16"/></svg>
+                Download PDF
+              </a>
+              <a class="button secondary" href="Abhishek_Biradar_Resume.pdf" target="_blank" rel="noreferrer">Open in a new tab</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Have a project or an opening in mind?</h2>
+        <p class="contact-text">I'm open to Full Stack Development and Software Development internship and entry-level opportunities.</p>
+        <p class="mail-row">
+          <a class="mail" href="mailto:abhishekbiradar883@gmail.com">abhishekbiradar883@gmail.com</a>
+          <button class="copy" type="button" data-copy="abhishekbiradar883@gmail.com">Copy email</button>
+          <span class="sr" role="status" aria-live="polite"></span>
+        </p>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/abhishek-biradar-990772329/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/abhishekbiradar883-tech" target="_blank" rel="noreferrer">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year">2026</span> Abhishek Biradar</span>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
